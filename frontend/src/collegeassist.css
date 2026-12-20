@@ -1,0 +1,124 @@
+:root {
+  --ca-ink: #172b3a;
+  --ca-muted: #627584;
+  --ca-primary: #087e83;
+  --ca-primary-dark: #086b70;
+  --ca-line: #dce7e8;
+  --ca-paper: #f4f8f7;
+}
+
+body { background: var(--ca-paper); color: var(--ca-ink); }
+.login { background: radial-gradient(circle at 12% 18%,rgba(19,156,151,.19),transparent 31%),radial-gradient(circle at 89% 82%,rgba(96,190,160,.2),transparent 29%),linear-gradient(140deg,#eaf4f2,#f7faf8 52%,#e5f1ed); }
+.login-card { max-width: 440px; padding: 42px; border-color: #d6e6e2; border-radius: 24px; box-shadow: 0 24px 65px rgba(18,67,70,.12); }
+.login-card .logo { background: linear-gradient(140deg,#19aaa3,#087e83); box-shadow: 0 8px 20px rgba(8,126,131,.24); }
+.login-card h1 { color: var(--ca-ink); letter-spacing: -.7px; }
+.login-card input:focus, .login-card select:focus { border-color: #45aaa0; box-shadow: 0 0 0 3px rgba(8,126,131,.12); }
+.login-card form > button { background: var(--ca-primary); }
+.login-card form > button:hover { background: var(--ca-primary-dark); }
+.login-card .auth-toggle { color: var(--ca-primary-dark); }
+.login-card .demo { border-color: #cfe5df; background: #eff8f4; }
+.app > .app-sidebar {
+  width: 252px; padding: 24px 15px; color: #e5f2f1;
+  background: linear-gradient(180deg, #12333d 0%, #102a35 100%);
+  border-right: 1px solid rgba(255,255,255,.08);
+}
+.app-sidebar .brand { padding: 4px 10px 28px; font-size: 19px; letter-spacing: -.45px; }
+.app-sidebar .brand span { background: linear-gradient(140deg,#19aaa3,#087e83); border-radius: 13px; box-shadow: 0 7px 20px rgba(0,0,0,.18); }
+.app-sidebar > button { color: #bed0d5; border-radius: 11px; padding: 12px 13px; font-size: 14px; }
+.app-sidebar > button:hover { background: rgba(255,255,255,.09); transform: none; }
+.app-sidebar > button.active { color: #fff; background: rgba(33,179,169,.2); box-shadow: inset 3px 0 #38c7b6; }
+.app > main { width: calc(100% - 252px); margin-left: 252px; padding: 28px clamp(22px, 3vw, 52px) 44px; background: var(--ca-paper); }
+.app > main > header { align-items: center; border-color: var(--ca-line); margin-bottom: 26px; }
+.app > main > header small { color: var(--ca-primary); font-weight: 750; letter-spacing: .03em; }
+.app > main > header h2 { color: var(--ca-ink); font-size: 27px; }
+.app > main > header .user { border-color: var(--ca-line); border-radius: 13px; box-shadow: none; }
+.app > main > header .user span { color: var(--ca-primary); }
+.hero { min-height: 265px; padding: 40px 44px; border-radius: 22px; background: radial-gradient(circle at 87% 8%,rgba(77,205,184,.22),transparent 28%),linear-gradient(125deg,#153e49,#176c70 70%,#17827d); box-shadow: 0 18px 40px rgba(16,65,73,.13); }
+.hero .pill { background: rgba(255,255,255,.14); color: #d8fffa; border: 1px solid rgba(255,255,255,.18); }
+.hero h1 { max-width: 650px; font-size: clamp(34px,4vw,48px); letter-spacing: -1.4px; }
+.hero p { max-width: 650px; color: #d2e9e8; line-height: 1.7; }
+.hero button { background: #fff; color: #116d70; box-shadow: none; }
+.hero button:hover { background: #e7fffa; }
+.hero-orb { background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.18); color: #e0fffa; }
+.dashboard-section-heading { display: flex; align-items: end; justify-content: space-between; margin: 30px 0 14px; }
+.section-kicker { color: var(--ca-primary); font-size: 10px; font-weight: 850; letter-spacing: .13em; }
+.dashboard-section-heading h2 { margin: 5px 0 4px; color: var(--ca-ink); font-size: 23px; letter-spacing: -.5px; }
+.dashboard-section-heading p { margin: 0; color: var(--ca-muted); font-size: 13px; }
+.student-service-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 12px; }
+.student-service-card { min-height: 136px; display: grid; grid-template-columns: 40px 1fr 16px; align-items: start; gap: 11px; padding: 16px; border: 1px solid var(--ca-line); border-radius: 15px; background: #fff; color: var(--ca-ink); text-align: left; box-shadow: 0 3px 12px rgba(22,60,68,.025); transition: transform .16s ease, border-color .16s ease, box-shadow .16s ease; }
+.student-service-card:hover { transform: translateY(-2px); border-color: #8ccbc3; box-shadow: 0 10px 22px rgba(22,87,89,.09); }
+.service-icon { width: 38px; height: 38px; display: grid; place-items: center; border-radius: 12px; background: #e5f5f2; color: #087e83; font-size: 11px; font-weight: 850; letter-spacing: .02em; }
+.service-copy { display: flex; flex-direction: column; gap: 7px; }
+.service-copy strong { font-size: 13px; }
+.service-copy small { color: var(--ca-muted); font-size: 11px; line-height: 1.5; }
+.service-arrow { color: #7a9b9d; font-size: 15px; }
+.dashboard-help-note { display: flex; gap: 10px; align-items: baseline; margin: 14px 0 25px; padding: 13px 15px; border: 1px solid #cfe5df; border-radius: 13px; background: #eaf6f2; color: #42665f; font-size: 12px; line-height: 1.5; }
+.dashboard-help-note strong { color: #176d68; white-space: nowrap; }
+.internship-qa-panel { margin: 0 0 20px; padding: 20px; border: 1px solid #cee4df; border-radius: 17px; background: linear-gradient(130deg,#eef8f4,#f7fbfa); }
+.internship-qa-heading h2 { margin: 5px 0; color: var(--ca-ink); font-size: 20px; }
+.internship-qa-heading p { max-width: 760px; margin: 0; color: var(--ca-muted); font-size: 12px; line-height: 1.6; }
+.internship-qa-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 9px; margin-top: 15px; }
+.internship-qa-grid button { min-height: 56px; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 11px 13px; border: 1px solid #d8e8e4; border-radius: 11px; background: #fff; color: #26434a; text-align: left; font-size: 12px; line-height: 1.45; }
+.internship-qa-grid button span { flex: 0 0 auto; color: var(--ca-primary); font-size: 15px; }
+.internship-qa-grid button:hover { border-color: #78bdb3; color: var(--ca-primary-dark); }
+.knowledge-library { margin-top: 20px; padding: 22px; }
+.knowledge-library-heading h2 { margin: 5px 0; color: var(--ca-ink); font-size: 21px; }
+.knowledge-library-heading p { max-width: 800px; color: var(--ca-muted); font-size: 12px; line-height: 1.6; }
+.knowledge-upload-form { display: grid; grid-template-columns: 1.5fr 1fr 1fr auto; align-items: end; gap: 11px; margin: 18px 0; padding: 16px; border: 1px solid var(--ca-line); border-radius: 13px; background: #f8fbfa; }
+.knowledge-upload-form label { display: flex; flex-direction: column; gap: 7px; color: #4c646c; font-size: 11px; font-weight: 750; }
+.knowledge-upload-form input, .knowledge-upload-form select { width: 100%; min-height: 41px; border: 1px solid #d2e0e1; border-radius: 9px; padding: 8px 10px; background: #fff; color: var(--ca-ink); font: inherit; font-size: 12px; }
+.knowledge-upload-form input[type="file"] { padding: 7px; }
+.knowledge-upload-form button { min-height: 41px; padding: 9px 13px; border: 0; border-radius: 9px; background: var(--ca-primary); color: #fff; font-size: 12px; font-weight: 750; white-space: nowrap; }
+.knowledge-upload-form button:disabled { opacity: .6; cursor: wait; }
+.knowledge-library-list h3 { display: flex; justify-content: space-between; align-items: center; color: var(--ca-ink); font-size: 14px; }
+.knowledge-library-list h3 span { color: var(--ca-primary); font-size: 11px; }
+.knowledge-library-list > p { color: var(--ca-muted); font-size: 12px; }
+.knowledge-document { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 12px 4px; border-top: 1px solid #e8eeee; }
+.knowledge-document > div { min-width: 0; display: grid; gap: 4px; }
+.knowledge-document strong { color: var(--ca-ink); font-size: 12px; }
+.knowledge-document small { overflow-wrap: anywhere; color: var(--ca-muted); font-size: 10px; }
+.knowledge-document span { color: #14806d; font-size: 10px; }
+.knowledge-document.archived span { color: #8b6770; }
+.knowledge-document button { flex: 0 0 auto; border: 1px solid #e1d6d8; border-radius: 8px; padding: 7px 9px; background: #fff; color: #85515b; font-size: 11px; }
+.knowledge-notice { padding: 10px 12px; border-radius: 9px; background: #eaf6f2; color: #176d68; font-size: 12px; }
+.app > main .grid .card, .app > main .card { border-color: var(--ca-line); border-radius: 15px; box-shadow: 0 4px 14px rgba(20,55,63,.035); }
+.app > main .stat strong { color: var(--ca-primary-dark); }
+.app > main .chat-shell { min-height: calc(100vh - 175px); }
+.chat-history-sidebar { border-color: rgba(20,110,108,.18) !important; background: #173b44 !important; }
+.chat-shell .chat-toolbar .chat-export-button { border-color: var(--ca-line); border-radius: 10px; }
+.chat-shell .welcome h2 { color: var(--ca-ink); }
+.chat-shell .composer { border-color: #d9e4e5; box-shadow: 0 8px 26px rgba(22,60,68,.08); }
+.chat-shell .send-button { background: var(--ca-primary); }
+.chat-shell .send-button:hover { background: var(--ca-primary-dark); }
+
+@media (max-width: 1100px) {
+  .student-service-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+@media (max-width: 760px) {
+  .app > .app-sidebar { width: 100%; height: auto; position: relative; bottom: auto; padding: 10px 12px; flex-direction: row; align-items: center; gap: 5px; overflow-x: auto; }
+  .app-sidebar .brand { flex: 0 0 auto; padding: 4px 9px; font-size: 15px; }
+  .app-sidebar .brand span { width: 34px; height: 34px; min-width: 34px; }
+  .app-sidebar > button { flex: 0 0 auto; width: auto; margin: 0; padding: 9px 10px; font-size: 12px; }
+  .app-sidebar > .logout-button { margin: 0; }
+  .app { display: block; }
+  .app > main { width: 100%; margin: 0; padding: 18px 14px 30px; }
+  .app > main > header { min-height: 70px; margin-bottom: 18px; }
+  .app > main > header h2 { font-size: 22px; }
+  .app > main > header .user { min-width: 0; padding: 8px 10px; }
+  .hero { min-height: 0; padding: 28px 22px; }
+  .hero h1 { font-size: 34px; }
+  .hero-orb { display: none; }
+  .student-service-grid { gap: 9px; }
+  .internship-qa-grid { grid-template-columns: 1fr; }
+  .knowledge-upload-form { grid-template-columns: 1fr; }
+  .student-service-card { min-height: 130px; grid-template-columns: 34px 1fr 12px; gap: 8px; padding: 12px 10px; }
+  .service-icon { width: 32px; height: 32px; }
+  .dashboard-help-note { display: block; }
+  .dashboard-help-note strong { display: block; margin-bottom: 4px; }
+}
+@media (max-width: 430px) {
+  .student-service-grid { grid-template-columns: 1fr; }
+  .student-service-card { min-height: 90px; }
+  .app-sidebar .brand { font-size: 0; gap: 0; }
+  .app-sidebar .brand span { font-size: 13px; }
+}

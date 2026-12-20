@@ -1,0 +1,268 @@
+/* =========================================================
+   CollegeAssistAI - Chat history and conversation layout
+   ========================================================= */
+
+.chat-shell {
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+  gap: 16px;
+  width: 100%;
+  min-height: calc(100vh - 150px);
+  overflow: hidden;
+}
+
+.chat-shell .chat-history-sidebar {
+  position: static;
+  top: auto;
+  left: auto;
+  bottom: auto;
+  width: auto;
+  min-width: 0;
+  height: auto;
+  min-height: 0;
+  border: 1px solid rgba(120, 92, 255, 0.18);
+  border-radius: 16px;
+  background: rgba(20, 17, 35, 0.96);
+  color: #fff;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.chat-history-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 4px 4px 12px;
+  color: #fff;
+}
+
+.new-chat-button {
+  border: 1px solid rgba(167, 139, 250, 0.35);
+  background: rgba(124, 92, 255, 0.14);
+  color: #fff;
+  border-radius: 9px;
+  padding: 7px 9px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.new-chat-button:hover { background: rgba(124, 92, 255, 0.28); }
+
+.chat-history-list {
+  flex: 1;
+  overflow-y: auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.chat-history-item {
+  width: 100%;
+  border: 0;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.78);
+  border-radius: 10px;
+  padding: 10px 9px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.chat-history-item:hover {
+  background: rgba(255, 255, 255, 0.07);
+  color: #fff;
+}
+
+.chat-history-item.active {
+  background: rgba(124, 92, 255, 0.22);
+  color: #fff;
+}
+
+.chat-history-icon { flex: 0 0 auto; font-size: 14px; }
+
+.chat-history-title {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  font-size: 13px;
+}
+
+.chat-history-empty {
+  color: rgba(255, 255, 255, 0.48);
+  font-size: 12px;
+  line-height: 1.5;
+  padding: 14px 8px;
+}
+
+/* Multilingual college helpdesk welcome and language controls */
+.chat-shell .welcome h2 { max-width: 720px; letter-spacing: -0.035em; }
+.language-picker { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 20px 0 12px; }
+.language-picker button {
+  border: 1px solid #d9deea; border-radius: 999px; background: #fff; color: #43506a;
+  padding: 8px 15px; font-weight: 700; transition: .15s ease;
+}
+.language-picker button:hover { border-color: #7562d8; color: #5140b4; }
+.language-picker button.selected { background: #edeaff; color: #4d3eb0; border-color: #c7befa; }
+.helpdesk-topics { display: flex; flex-wrap: wrap; justify-content: center; gap: 7px; margin: 8px auto 18px; }
+.helpdesk-topics span { border: 1px solid #e5e8f0; border-radius: 999px; color: #5f6b82; background: #fff; padding: 6px 10px; font-size: 12px; }
+.chat-shell .welcome .prompts { max-width: 850px; }
+.chat-shell .welcome .prompts button { min-height: 56px; text-align: left; }
+@media (max-width: 650px) {
+  .language-picker button { padding: 8px 12px; }
+  .helpdesk-topics { gap: 6px; }
+}
+
+.chat-shell > .chat {
+  min-width: 0;
+  width: 100%;
+  max-width: none;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.chat-shell .chat-messages,
+.chat-shell .messages {
+  width: 100% !important;
+  max-width: 1200px !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  padding-left: 40px !important;
+  padding-right: 40px !important;
+  box-sizing: border-box;
+}
+
+.chat-shell .message,
+.chat-shell .msg {
+  width: 100% !important;
+  max-width: 100% !important;
+  box-sizing: border-box;
+}
+
+.chat-shell .message.assistant,
+.chat-shell .msg.ai {
+  width: 100% !important;
+  max-width: 100% !important;
+  justify-content: flex-start;
+}
+
+.chat-shell .message.user,
+.chat-shell .msg.user {
+  width: 100% !important;
+  max-width: 100% !important;
+  justify-content: flex-end;
+}
+
+.chat-shell .message-content {
+  box-sizing: border-box;
+  max-width: 80% !important;
+  min-width: 120px;
+  padding: 14px 18px;
+  line-height: 1.6;
+  word-wrap: break-word;
+  overflow-wrap: anywhere;
+}
+
+.chat-shell .message.assistant .message-content {
+  max-width: 82% !important;
+}
+
+.chat-shell .message.user .message-content {
+  max-width: 70% !important;
+}
+
+.chat-shell .chat-input-container {
+  width: 100% !important;
+  max-width: 1100px !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  padding-left: 30px !important;
+  padding-right: 30px !important;
+  box-sizing: border-box;
+}
+
+.chat-shell .chat-input {
+  width: 100% !important;
+  min-height: 55px;
+}
+
+.chat-shell .download-chat { margin-left: auto; margin-right: 30px; }
+
+@media (min-width: 1400px) {
+  .chat-shell {
+    grid-template-columns: 260px minmax(0, 1fr);
+  }
+
+  .chat-shell .chat-messages,
+  .chat-shell .messages {
+    max-width: 1350px !important;
+    padding-left: 60px !important;
+    padding-right: 60px !important;
+  }
+
+  .chat-shell .chat-input-container { max-width: 1200px !important; }
+
+  .chat-shell .message.assistant .message-content { max-width: 85% !important; }
+  .chat-shell .message.user .message-content { max-width: 75% !important; }
+}
+
+@media (max-width: 1200px) {
+  .chat-shell .chat-messages,
+  .chat-shell .messages {
+    max-width: 100% !important;
+    padding-left: 30px !important;
+    padding-right: 30px !important;
+  }
+
+  .chat-shell .message.assistant .message-content { max-width: 85% !important; }
+}
+
+@media (max-width: 900px) {
+  .chat-shell {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+
+  .chat-history-sidebar {
+    max-height: 190px;
+  }
+
+  .chat-shell .chat-messages,
+  .chat-shell .messages {
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+  }
+
+  .chat-shell .message-content { max-width: 90% !important; }
+}
+
+@media (max-width: 650px) {
+  .chat-history-sidebar { display: none; }
+
+  .chat-shell {
+    display: block;
+    width: 100%;
+  }
+
+  .chat-shell > .chat { width: 100%; }
+
+  .chat-shell .chat-messages,
+  .chat-shell .messages {
+    padding-left: 12px !important;
+    padding-right: 12px !important;
+  }
+
+  .chat-shell .message-content { max-width: 94% !important; }
+
+  .chat-shell .chat-input-container {
+    padding-left: 12px !important;
+    padding-right: 12px !important;
+  }
+}

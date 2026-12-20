@@ -1,0 +1,17 @@
+
+.env
+*.env
+backend/.env
+node_modules/
+venv/
+.venv/
+env/
+__pycache__/
+.next/
+dist/
+build/
+*.db
+*.sqlite
+*.zip
+*.pt
+*.onnx

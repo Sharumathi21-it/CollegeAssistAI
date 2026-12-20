@@ -1,0 +1,589 @@
+/* =========================================================
+   CollegeAssistAI Opportunity and Application Tracker
+   ========================================================= */
+
+.opportunity-browser {
+  width: 100%;
+}
+
+.opportunity-summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 18px;
+  padding: 18px 20px;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 8px 28px rgba(15, 23, 42, 0.06);
+}
+
+.opportunity-summary strong {
+  font-size: 28px;
+}
+
+.opportunity-summary span,
+.opportunity-summary small {
+  color: #64748b;
+}
+
+
+/* =========================================================
+   FILTERS
+   ========================================================= */
+
+.opportunity-filters,
+.custom-date-filter {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(155px, 1fr));
+  gap: 12px;
+
+  background: #fff;
+  padding: 16px;
+  border-radius: 18px;
+  margin-bottom: 14px;
+
+  box-shadow: 0 8px 28px rgba(15, 23, 42, 0.06);
+}
+
+.opportunity-filters label,
+.custom-date-filter label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+
+  font-size: 12px;
+  font-weight: 800;
+  color: #475569;
+}
+
+.opportunity-filters select,
+.opportunity-filters input,
+.custom-date-filter input {
+  width: 100%;
+  min-height: 42px;
+
+  box-sizing: border-box;
+
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+
+  padding: 10px 11px;
+
+  background: #fff;
+  color: #0f172a;
+
+  font: inherit;
+
+  outline: none;
+}
+
+.opportunity-filters select:focus,
+.opportunity-filters input:focus,
+.custom-date-filter input:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
+}
+
+.opportunity-filters input[type="date"],
+.custom-date-filter input[type="date"] {
+  cursor: pointer;
+  color-scheme: light;
+}
+
+.filter-reset {
+  align-self: end;
+
+  min-height: 42px;
+
+  border: 0;
+  border-radius: 10px;
+
+  padding: 11px 14px;
+
+  background: #eef2ff;
+  color: #4338ca;
+
+  font-weight: 800;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease;
+}
+
+.filter-reset:hover {
+  background: #e0e7ff;
+  transform: translateY(-1px);
+}
+
+
+/* =========================================================
+   MONTH GROUPING
+   ========================================================= */
+
+.opportunity-month {
+  margin: 28px 0 38px;
+}
+
+.month-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  border-bottom: 2px solid #e2e8f0;
+
+  margin-bottom: 16px;
+  padding-bottom: 10px;
+}
+
+.month-heading span {
+  font-size: 20px;
+  font-weight: 900;
+
+  letter-spacing: 0.05em;
+
+  color: #172554;
+}
+
+.month-heading small {
+  color: #64748b;
+}
+
+
+/* =========================================================
+   OPPORTUNITY CARD
+   ========================================================= */
+
+.modern-opportunity {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.opportunity-topline {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  gap: 10px;
+}
+
+.source-badge {
+  display: inline-flex;
+
+  color: #fff;
+
+  border-radius: 999px;
+
+  padding: 7px 12px;
+
+  font-size: 12px;
+  font-weight: 900;
+
+  letter-spacing: 0.02em;
+}
+
+.posted-date {
+  font-size: 12px;
+  color: #64748b;
+}
+
+.company-line {
+  margin: 0;
+  color: #475569;
+}
+
+
+/* =========================================================
+   MATCH SCORE
+   ========================================================= */
+
+.match-highlight {
+  padding: 13px;
+
+  border-radius: 14px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #f5f3ff,
+      #eff6ff
+    );
+
+  border: 1px solid #ddd6fe;
+}
+
+.match-highlight > div:first-child {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.match-highlight strong {
+  font-size: 27px;
+  color: #4f46e5;
+}
+
+.match-highlight span {
+  font-weight: 800;
+  color: #475569;
+}
+
+.match-track {
+  height: 8px;
+
+  background: #e2e8f0;
+
+  border-radius: 999px;
+
+  overflow: hidden;
+
+  margin-top: 8px;
+}
+
+.match-track span {
+  display: block;
+
+  height: 100%;
+
+  background:
+    linear-gradient(
+      90deg,
+      #7c3aed,
+      #2563eb
+    );
+
+  border-radius: 999px;
+
+  transition: width 0.25s ease;
+}
+
+
+/* =========================================================
+   OPPORTUNITY META
+   ========================================================= */
+
+.opportunity-meta {
+  display: grid;
+
+  grid-template-columns:
+    repeat(
+      2,
+      minmax(0, 1fr)
+    );
+
+  gap: 8px;
+
+  font-size: 13px;
+
+  color: #334155;
+}
+
+.missing-skills {
+  color: #92400e;
+
+  background: #fffbeb;
+
+  padding: 8px 10px;
+
+  border-radius: 10px;
+}
+
+
+/* =========================================================
+   ACTION BUTTON
+   ========================================================= */
+
+.opportunity-actions {
+  display: flex;
+
+  gap: 10px;
+
+  margin-top: auto;
+
+  padding-top: 6px;
+}
+
+.direct-apply-button {
+  display: flex;
+
+  justify-content: center;
+  align-items: center;
+
+  width: 100%;
+
+  text-decoration: none;
+
+  border-radius: 12px;
+
+  padding: 13px 16px;
+
+  background: #4f46e5;
+
+  color: #fff !important;
+
+  font-weight: 900;
+
+  transition:
+    transform 0.15s ease,
+    filter 0.15s ease;
+}
+
+.direct-apply-button:hover {
+  filter: brightness(0.95);
+
+  transform: translateY(-1px);
+}
+
+
+/* =========================================================
+   APPLICATION TRACKING
+   ========================================================= */
+
+.application-tracker {
+  display: grid;
+
+  grid-template-columns:
+    repeat(
+      auto-fit,
+      minmax(300px, 1fr)
+    );
+
+  gap: 18px;
+}
+
+.application-card {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 12px;
+}
+
+.application-head {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  gap: 10px;
+}
+
+.application-source {
+  background: #475569;
+}
+
+.application-details {
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 8px;
+
+  font-size: 13px;
+
+  color: #475569;
+}
+
+
+/* =========================================================
+   APPLICATION STATUS
+   ========================================================= */
+
+.status-selector {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 7px;
+
+  font-weight: 800;
+
+  font-size: 13px;
+
+  color: #334155;
+}
+
+.status-selector select {
+  min-height: 42px;
+
+  border: 1px solid #cbd5e1;
+
+  border-radius: 10px;
+
+  padding: 9px 10px;
+
+  background: #fff;
+
+  font: inherit;
+
+  outline: none;
+}
+
+.status-selector select:focus {
+  border-color: #6366f1;
+
+  box-shadow:
+    0 0 0 3px
+    rgba(99, 102, 241, 0.1);
+}
+
+
+/* =========================================================
+   APPLICATION PROGRESS
+   ========================================================= */
+
+.application-progress {
+  display: grid;
+
+  grid-template-columns:
+    repeat(
+      4,
+      1fr
+    );
+
+  gap: 5px;
+
+  margin: 4px 0;
+}
+
+.application-progress span {
+  text-align: center;
+
+  padding: 7px 3px;
+
+  border-radius: 8px;
+
+  background: #e2e8f0;
+
+  color: #64748b;
+
+  font-size: 10px;
+
+  font-weight: 800;
+}
+
+.application-progress span.done {
+  background: #dcfce7;
+
+  color: #166534;
+}
+
+
+/* =========================================================
+   STATUS MESSAGE
+   ========================================================= */
+
+.application-status-message {
+  margin-bottom: 14px;
+
+  padding: 12px 15px;
+
+  border-radius: 12px;
+}
+
+.success {
+  color: #166534;
+
+  background: #dcfce7;
+}
+
+
+/* =========================================================
+   EMPTY / ERROR STATES
+   ========================================================= */
+
+.opportunity-empty {
+  padding: 35px 20px;
+
+  text-align: center;
+
+  color: #64748b;
+
+  background: #fff;
+
+  border: 1px dashed #cbd5e1;
+
+  border-radius: 16px;
+}
+
+.opportunity-error {
+  padding: 14px 16px;
+
+  margin-bottom: 16px;
+
+  border-radius: 12px;
+
+  color: #991b1b;
+
+  background: #fef2f2;
+
+  border: 1px solid #fecaca;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 900px) {
+  .opportunity-filters {
+    grid-template-columns:
+      repeat(
+        2,
+        minmax(0, 1fr)
+      );
+  }
+}
+
+@media (max-width: 700px) {
+  .opportunity-summary {
+    align-items: flex-start;
+
+    flex-direction: column;
+  }
+
+  .opportunity-filters,
+  .custom-date-filter {
+    grid-template-columns: 1fr;
+  }
+
+  .opportunity-meta {
+    grid-template-columns: 1fr;
+  }
+
+  .application-progress {
+    grid-template-columns:
+      repeat(
+        2,
+        1fr
+      );
+  }
+
+  .opportunity-topline {
+    align-items: flex-start;
+
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 480px) {
+  .opportunity-summary strong {
+    font-size: 23px;
+  }
+
+  .opportunity-month {
+    margin-top: 20px;
+  }
+
+  .application-tracker {
+    grid-template-columns: 1fr;
+  }
+
+  .direct-apply-button {
+    padding: 12px;
+  }
+}
